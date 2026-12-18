@@ -1,0 +1,387 @@
+/*fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap'); 
+
+body h1, h2{
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal; 
+}
+
+body p{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+/*Body text and fallback list*/
+body {
+    background-image:url(images/background.jpg) ; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 825px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: antiquewhite;
+}
+
+/*Container Home page*/
+#containter {
+    margin: 0 auto;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto auto;
+    gap: 15px;
+}
+
+/*Container Album page*/
+#container2 {
+    margin: 0 auto;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto auto auto;
+    gap: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*Container Merch page*/
+#container3 {
+    margin: 0 auto;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto auto auto auto;
+    gap: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*Logo & Title*/
+#logo img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+#logo {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+header {
+    display: grid;
+    grid-template-columns: auto  auto;
+    grid-template-rows: auto;
+    align-items: center;
+    justify-content: start;
+    background: black;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    grid-column: span 2;
+}
+h1 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    font-size: 55px;
+    font-family: "Lemon", serif;
+    font-weight: 400;
+    color: white;
+}
+
+/*Navigation*/
+#nav1, #navmerch {
+    background: #700F10;
+    padding: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+#nav1 {
+    grid-column: span 2;
+}
+nav ul{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 40px;
+}
+
+/*Styling Navigation*/
+nav a{
+    color: white;
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #ffbdaA;
+}
+#navmerch{
+    grid-column: span 4 ;
+}
+
+/*Merch Page Header*/
+#container3 header{
+    grid-column: span 4;
+}
+
+/*Album Cover*/
+#Cover {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+#Cover img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+}
+
+/*Biography*/
+#Biography h2,h3{
+
+    text-align: center;
+}
+#Biography h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 55px;
+    font-weight: normal;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+#Biography h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+#Biography p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+/*Streaming Button*/
+#listen{
+    display: table;
+    margin-top: 15px;
+    padding: 12px 35px;
+    border: 2px solid #e66b91;
+    border-radius: 30px;
+    color: antiquewhite;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin: 15px auto;
+}
+
+#listen:hover{
+    background: #e66b91;
+    color: black;
+}
+
+/*Footer*/
+footer{
+    grid-column: span 2;
+    background: #000000;
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer a{
+    color: antiquewhite;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+footer a:hover{
+color: #ffbdaA;
+}
+
+/*Order Page Items*/
+#Tshirt {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+#Vinyl {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+#Sweatshirt {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+#Tshirt img, #Vinyl img, #Sweatshirt img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    background: #786876;
+}
+#Tshirt p, #Vinyl p, #Sweatshirt p {
+    color: antiquewhite;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+/*Add to cart mock button*/
+.Button {
+    display: inline-block;
+    border: 2px solid #e66b91;
+    border-radius: 25px;
+    padding: 8px 20px;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.Button:hover {
+    background: #e66b91;
+    color: black;
+}
+
+/*Order Form and styling*/
+#OrderForm {
+    grid-column: 4;
+    grid-row: 3;
+    background: #786876;
+    padding: 20px;
+    border: 1px solid #e66b91;
+}
+
+#OrderForm form{
+    display: grid;
+    gap: 10px;
+    font-size: 13px;
+}
+
+#OrderForm input[type="text"], #OrderForm input[type="tel"],#OrderForm select {
+    width: 100%;
+    height: 32px;
+    box-sizing: border-box;
+    padding: 7px;
+    background: #3f373e;
+    color: white;
+    border: 1px solid #e66b91;
+}
+
+#OrderForm input, #OrderForm select{
+    border: 1px solid  #e66b91;
+    padding: 7px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#OrderForm input[type="submit"]{
+    background: #3f373e;
+    border: 2px solid  #e66b91;
+    border-radius: 20px;
+    padding: 8px 20px;
+    cursor: pointer;
+    color: antiquewhite;
+}
+
+#OrderForm input[type="submit"]:hover{
+    background: #e66b91
+}
+
+/*Page 3 Footer*/
+#container3 footer {
+    grid-column: span 4;
+    background: black;
+    color: antiquewhite;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+/*Track list*/
+#tracklist {
+    grid-column: 1;
+    grid-row: 3;
+    padding: 10px;
+    color: antiquewhite;
+}
+
+#tracklist h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+#tracklist p {
+    columns: 2;
+    column-gap: 25px;
+    padding-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+/*Mock Embedded playlist*/
+#playlist{
+    grid-column: 2;
+    grid-row: 3;
+    width: 100%;
+    display: block;
+}
+
+#playlist img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+ 
+}
+
+/*Band Graphics*/
+#Band{
+    grid-column: 1;
+    grid-row: 3;
+    align-self: end;
+}
+
+#Band img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+#Window{
+    grid-column: span  2;
+    grid-row: 4;
+}
+
+#Window img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}

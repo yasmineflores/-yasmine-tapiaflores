@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>MerchPage</title>
+    <script src="https://kit.fontawesome.com/db798215cb.js" crossorigin="anonymous"></script>
+    <link href="stylesheet.css" rel="stylesheet" type="text/css">
+</head>
+
+<body> <!-- All content that will show on the webpage goes here -->
+
+  <div id="container3">
+<!-- Website Logo Link and Title -->
+<header>
+  <div id="logo">
+   <a href="index.html">
+    <img src="images/logo.png" alt="Band Logo" width="50">
+    </a>
+  </div>
+  <h1>MERCH</h1>
+</header>
+
+
+    <!-- Navigation System -->
+<nav id="navmerch">
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="album.html">ALBUM</a></li>
+        <li><a href="merch.html">MERCH</a></li>
+    </ul>
+</nav>
+
+<!-- Tshirt Merch & Mock Add To Cart-->
+    <div id="Tshirt">
+  <img src="images/tshirt.jpg" alt="Band Tshirt"  width="300">
+  <p>Tshirt</p>
+  <p>$20.99</p>
+  <p><span class="Button">Add To Cart</span></p>
+  </div>
+
+  <!-- Vinyl Merch & Mock Add To Cart-->
+  <div id="Vinyl">
+<img src="images/vinyl.jpg" alt="Band Album" width="300">
+  <p>Vinyl Record</p>
+  <p>$18.99</p>
+  <p><span class="Button">Add To Cart</span></p>
+  </div>
+
+  <!-- Sweatshirt Merch & Mock Add To Cart-->
+  <div id="Sweatshirt">
+<img src="images/sweatshirt.jpg" alt="Band Sweatshirt" width="300">
+  <p>Sweatshirt</p>
+  <p>$30.00</p>
+  <p><span class="Button">Add To Cart</span></p>
+  </div>
+
+   <!-- Order form-->
+<div id="OrderForm">
+  <form action="index.html" method="post">
+    <p><label>Name * <input type="text" name="Customer" required></label></p>
+    <p><label>Address <input type="text" name="address"></label></p>
+    <p><label>Phone <input type="tel" name="phone"></label></p>
+    
+
+     <!--checkbox on what mechandise to purchase-->
+    <label>Select A Product:
+        <select name="Merch">
+           <option value="VR">Vinyl Record</option>
+            <option value="TSS">Tshirt Small</option>
+            <option value="TSM">Tshirt Medium</option>
+            <option value="TSL">Tshirt Large</option>
+            <option value="SSS">Sweatshirt Small</option>
+            <option value="SSM">Sweatshirt Medium</option>
+            <option value="SSL">Sweatshirt Large</option>
+        </select>
+    </label>
+
+     <!-- Submit Button-->
+    <p><input type="submit" value="Submit Order"></p>
+  </form>
+</div>
+
+ <!-- Footer -->
+    <footer> 
+      <p>©Copyright Yasmine Tapia Flores 2026. All Rights Reserved.
+
+      <!-- Social media -->
+      <a href="https://www.tiktok.com/" target="_blank">
+      <i class="fa-brands fa-tiktok"  aria-hidden="true"></i></a>
+      
+      <a href="https://open.spotify.com/" target="_blank">
+      <i class="fa-brands fa-spotify"  aria-hidden="true"></i></a>
+
+      <a  href="https://www.instagram.com/" target="_blank">
+      <i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      </p>
+    </footer>
+  
+    </div>
+</body>
+</html>
